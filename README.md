@@ -6,6 +6,10 @@
 
 ![NDOX BI](screenshots/ndox.webp)
 
+| Appel vocal | Mobile |
+| --- | --- |
+| ![Appel vocal](screenshots/ndox-2.webp) | <img src="screenshots/ndox-mobile.webp" alt="Mobile" width="220"> |
+
 ## Le besoin
 
 Après la pluie, l'eau qui stagne attire les moustiques. Les mairies et les habitants ont besoin de savoir où agir, et avant quel jour.
@@ -13,7 +17,7 @@ Après la pluie, l'eau qui stagne attire les moustiques. Les mairies et les habi
 ## Fonctionnalités
 
 - Carte des points à risque
-- Évolution sur dix jours
+- Évolution sur dix jours, avec un cerne par jour d'eau stagnante
 - Simulateur d'appel vocal en wolof
 - Comparaison avec et sans le dispositif
 
